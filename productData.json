@@ -1,0 +1,6 @@
+[
+    { "item": "Apple", "price": 1.5, "img": "images/apple.jpg"},
+    { "item": "Banana", "price": 1.0, "img": "images/banana.jpg"},
+    { "item": "Chips Ahoy!", "price": 2.5, "img": "images/chipsahoy.jpg"},
+    { "item": "Pineapple Juice", "price": 2.8, "img": "images/pineappleJuice.jpg"}
+]

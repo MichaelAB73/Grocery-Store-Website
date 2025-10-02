@@ -1,0 +1,205 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0; /* Remove default spacing on browser to make header fit */
+  background-color: rgb(164, 184, 133);
+}
+
+header {
+  display: flex;
+  align-items: center; /* Centers Items */
+  background-color: #a99c81;
+  padding-left: 20px;
+}
+
+.logo {
+  height: 150px; /* Height and width of logo are set */
+  width: 150px;
+  margin-right: 20px; /* Push it to left a little to give room*/
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 24px;
+  transition: transform 0.3s ease; /* Sets up hover transition */
+}
+  
+.subtitle:hover {
+  transform: scale(1.1); /* Adds 10% size boost to title in Header */
+}
+
+.welcome {
+  font-size: 50px;
+  padding-left: 280px; /* Centers welcome on page */
+}
+
+h1:hover {
+  text-shadow: 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255); /* Adds H/V/Radius */
+}
+
+.product-title {
+  padding-top: 20px;
+  padding-left: 630px; /* Centers welcome on page */
+  font-size: 30px;
+  text-decoration: underline;
+}
+
+.product-title:hover {
+  text-shadow: 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255);/* Adds glow H/V/Radius */
+}
+
+.product-descript {
+  padding-top: 20px;
+  padding-left: 25px;
+  transition: transform 0.3s ease; /* Sets up hover transition */
+}
+
+.product-descript:hover {
+  transform: scale(1.02); /* Adds 10% size boost to title in Header */
+  text-shadow: 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255);/* Adds glow H/V/Radius */
+}
+
+#productDesc {
+  display: flex;
+  flex-wrap: wrap; /* Allows wrapping to next line */
+  gap: 10px; /* Space between product cards */
+  justify-content: space-between; /* Evenly spaces outs items */
+  padding: 50px;  /* Add 50 px to top, right, bottom and left */
+}
+  
+.productArea {
+  width: 250px;   /* Fixed width and height so all cards are same size*/
+  height: 320px; /* Fixed width and height so all cards are same size*/
+  background:  #a99c81;
+  border: 1px solid #ffffff;
+  padding: 15px;
+  display: flex;
+  flex-direction: column; /* Arranges the items vertically */
+  font-size: 20px;
+  align-items: center; /* Center Images */
+  text-align: center; /* Center Text */
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transition for boxes*/
+}
+
+.productArea:hover {
+  transform: translateY(-8px) scale(1.05); /* Lifts Products and zooms 5%*/
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Adds black box shawdow */
+  background-color: #ffffff; /* Changes Background Color */
+}
+  
+.product-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px; /* Curves the photo edges */
+  margin-bottom: 10px;
+  background-color: #ffffff;
+}
+
+.cart-title {
+  padding-left: 645px; /* Center the my cart text */
+  font-size: 30px;
+}
+
+.cart-title:hover {
+  text-shadow: 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255);/* Adds glow H/V/Radius */
+}
+
+.cartButton{
+  color:  #000000; /* Text color change */
+  padding: 10px 30px;  /* Top/bottom and left/right padding */
+  font-size: 13px;
+  position: relative;
+  cursor: pointer; /* Changes the cursor to a pointer, more suitable */
+}
+
+.cartButton:hover{
+  background: rgb(164, 184, 133);
+  transition: 1s;
+}
+
+#cartDesc {
+  background-color: #fdfdfd;
+  border: 3px solid #a99c81;
+  margin: 0 auto;  /* Puts shopping cart in middle of page */
+  max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Adds a shadow behind my cart card*/
+}
+
+#cartDesc h3 {
+  margin-left: 125px;
+  margin-top: 0;
+  font-size: 24px;
+}
+
+#cartDesc li {
+  padding-top: 10px; /* Space between the list items */
+  padding-left: 115px; /* Moves the list items 100 px to the left */
+}
+
+#cartDesc p {
+  padding-left: 140px; 
+  padding-top: 10px;
+}
+
+#thankYouMessage {
+  background-color: #fdfdfd;
+  max-width: 400px; /* Set max width */
+  font-size: 25px;
+  margin: 0 auto; /* Centers text */
+  padding-left: 15px;
+}
+
+#thankYouMessage:hover {
+  transform: scale(1.1); /* Adds 10% size boost to title in Header */
+}
+
+.checkout-button{
+  color:  #000000;
+  display: block;
+  margin: 0 auto; /* Centers Button */
+  border: 1px solid  #fffffc;
+  padding: 10px 35px; /* Padding 10 px Top/Botoom 35 px left/right */
+  font-size: 13px;
+  position: relative;
+  cursor: pointer; /* Changes the cursor to a pointer, more suitable */
+  margin-bottom: 10px;
+}
+
+.checkout-button:hover{
+  background: #a99c81;
+  transition: 1s;
+}
+
+.brew-title {
+  text-align: center;
+}
+
+.brew-descript {
+  text-align: center;
+}
+
+.brew-descript:hover {
+  text-shadow: 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255), 0 0 5px rgb(255, 255, 255);/* Adds glow H/V/Radius */
+  transform: translateY(-8px) scale(1.01); /* Lifts Products and zooms 1% */
+}
+
+#brewery-info div { /* Div allows for each brewery to have the following css */
+  background-color: #a99c81;  
+  padding: 10px; /* Padding 10 px all around */
+  margin: 10px; /* Margin 10 px all around */
+  text-align: center;
+  border-radius: 12px; /* Curves Radius */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: black; 
+}
+
+#brewery-info div:hover {
+  transform: scale(1.02); /* Zooms in 2% when hovered */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); /* Adds a shadow behind when hovered */
+  font-size: 18px; 
+  text-transform: uppercase;  /* Make all text uppercase */
+  color: white;
+}
+
